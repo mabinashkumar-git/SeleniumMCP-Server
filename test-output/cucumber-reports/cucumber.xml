@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="63.919" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="AutomationExercise - Signup" name="Successful user signup, account creation and logout" time="63.834">
+<system-out><![CDATA[
+Given the user is on the AutomationExercise home page.......................passed
+When the user navigates to Signup Login.....................................passed
+And the user provides name "Abinash Kumar Mallick" and a unique email.......passed
+And the user fills account information with password "Testing@1234856" and DOB "20","January","1994".passed
+And the user fills address information with first name "Abinash", last name "Mallick", address "Kondapur, Hyderabad, Telangana", country "India", state "Telangana", city "Hyderabad", zipcode "500084", mobile "7896541230".passed
+And the user submits the Create Account form................................passed
+Then the account should be created with header "Account Created!"...........passed
+And the user clicks Continue and then Logout................................passed
+]]></system-out>
+</testcase>
+</testsuite>
